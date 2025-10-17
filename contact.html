@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Expert Educational Consultancy</title>
+    <meta name="description" content="Contact Expert Educational Consultancy for medical admission guidance. Book consultation, get in touch with our Delhi office, or submit your inquiry.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Expert Educational Consultancy</h2>
+                <span class="tagline">Since 1995</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="how-it-works.html" class="nav-link">How It Works</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="contact.html" class="nav-cta">Login/Sign Up</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in touch for personalized medical admission guidance</p>
+        </div>
+    </section>
+
+    <!-- Contact Section
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <div class="contact-info-section">
+                    <h2>Get In Touch</h2>
+                    <p
+                        Ready to start your medical career journey? Our expert team is here to provide 
+                        personalized guidance and answer all your questions about medical admissions.
+                    </p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Office Address</h4>
+                                <p>
+                                    Expert Educational Consultancy<br>
+                                    123 Medical Plaza, Connaught Place<br>
+                                    New Delhi - 110001, India
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Phone Numbers</h4>
+                                <p>
+                                    Primary: +91-11-4567-8900<br>
+                                    Secondary: +91-11-4567-8901<br>
+                                    WhatsApp: +91-98765-43210
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email Addresses</h4>
+                                <p>
+                                    General Inquiries: info@expertconsultancy.com<br>
+                                    Admissions: admissions@expertconsultancy.com<br>
+                                    Support: support@expertconsultancy.com
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Office Hours</h4>
+                                <p>
+                                    Monday - Friday: 9:00 AM - 7:00 PM<br>
+                                    Saturday: 10:00 AM - 5:00 PM<br>
+                                    Sunday: Closed (Emergency support available)
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-connect">
+                        <h4>Connect With Us</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link">
+                                <i class="fab fa-facebook"></i>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-twitter"></i>
+                                <span>Twitter</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-linkedin"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-youtube"></i>
+                                <span>YouTube</span>
+                            </a>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- Contact Form -->
+                <div class="contact-form-section">
+                    <div class="form-container">
+                        <h2>Send Us a Message</h2>
+                        <p>Fill out the form below and we'll get back to you within 24 hours.</p>
+                        
+                        <form id="contactForm" class="contact-form" action="php/contact.php" method="POST" novalidate>
+                            <!-- Honeypot field for spam prevention -->
+                            <div class="visually-hidden">
+                                <label for="website">Leave this field empty</label>
+                                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                            </div>
+                            
+                            <!-- CSRF Token -->
+                            <input type="hidden" name="csrf_token" id="csrf_token" value="">
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name <span class="required">*</span></label>
+                                    <input type="text" id="firstName" name="firstName" required 
+                                           minlength="2" maxlength="50"
+                                           pattern="[A-Za-z\s]+" 
+                                           title="Please enter a valid first name (letters and spaces only)"
+                                           aria-required="true">
+                                    <div class="error-message" id="firstNameError"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name <span class="required">*</span></label>
+                                    <input type="text" id="lastName" name="lastName" required
+                                           minlength="2" maxlength="50"
+                                           pattern="[A-Za-z\s]+"
+                                           title="Please enter a valid last name (letters and spaces only)"
+                                           aria-required="true">
+                                    <div class="error-message" id="lastNameError"></div>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email Address <span class="required">*</span></label>
+                                    <input type="email" id="email" name="email" required
+                                           pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                                           title="Please enter a valid email address"
+                                           aria-required="true">
+                                    <div class="error-message" id="emailError"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number <span class="required">*</span></label>
+                                    <input type="tel" id="phone" name="phone" required
+                                           pattern="[0-9]{10,15}"
+                                           title="Please enter a valid 10-15 digit phone number"
+                                           aria-required="true"
+                                           placeholder="e.g., 9876543210">
+                                    <div class="error-message" id="phoneError"></div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="program">Program of Interest <span class="required">*</span></label>
+                                <select id="program" name="program" required aria-required="true">
+                                    <option value="">Select a program</option>
+                                    <option value="mbbs">MBBS</option>
+                                    <option value="bds">BDS</option>
+                                    <option value="bams">BAMS</option>
+                                    <option value="bhms">BHMS</option>
+                                    <option value="md">MD</option>
+                                    <option value="ms">MS</option>
+                                    <option value="diploma">Diploma</option>
+                                    <option value="fcps">FCPS/CPS</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <div class="error-message" id="programError"></div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="neetScore">NEET Score (if applicable)</label>
+                                    <input type="number" id="neetScore" name="neetScore" 
+                                           min="0" max="720" step="1"
+                                           aria-describedby="neetScoreHelp">
+                                    <small id="neetScoreHelp" class="form-text">Enter your NEET score out of 720</small>
+                                    <div class="error-message" id="neetScoreError"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="preferredLocation">Preferred Location</label>
+                                    <input type="text" id="preferredLocation" name="preferredLocation" 
+                                           maxlength="100"
+                                           placeholder="e.g., Delhi, Mumbai, Bangalore">
+                                    <div class="error-message" id="locationError"></div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="serviceType">Service Required <span class="required">*</span></label>
+                                <select id="serviceType" name="serviceType" required aria-required="true">
+                                    <option value="">Select service type</option>
+                                    <option value="consultation">Free Consultation</option>
+                                    <option value="basic">Basic Guidance Package</option>
+                                    <option value="complete">Complete Guidance Package</option>
+                                    <option value="premium">Premium Package</option>
+                                    <option value="custom">Custom Requirements</option>
+                                </select>
+                                <div class="error-message" id="serviceTypeError"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message <span class="required">*</span></label>
+                                <textarea id="message" name="message" rows="5" required
+                                          minlength="10" maxlength="1000"
+                                          aria-required="true"
+                                          placeholder="Please describe your requirements, academic background, and any specific questions you have (10-1000 characters)"></textarea>
+                                <div class="error-message" id="messageError"></div>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                                    <span class="checkmark" aria-hidden="true"></span>
+                                    <span class="checkbox-text">Subscribe to our newsletter for admission updates and tips</span>
+                                </label>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="privacy" name="privacy" required
+                                           aria-required="true">
+                                    <span class="checkmark" aria-hidden="true"></span>
+                                    <span class="checkbox-text">I agree to the <a href="privacy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a> and <a href="terms.html" target="_blank" rel="noopener noreferrer">Terms of Service</a> <span class="required">*</span></span>
+                                </label>
+                                <div class="error-message" id="privacyError"></div>
+                            </div>
+
+                            <div id="formStatus" class="form-status" role="alert" aria-live="polite"></div>
+
+                            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-loading">
+                                    <i class="fas fa-spinner fa-spin"></i> Sending...
+                                </span>
+                                <i class="fas fa-paper-plane btn-icon" aria-hidden="true"></i>
+                            </button>
+                        </form>
+
+                        <script>
+                        // Generate CSRF token
+                        document.addEventListener('DOMContentLoaded', function() {
+                            // Generate a simple CSRF token
+                            const csrfToken = Math.random().toString(36).substring(2, 15) + Math.random().toString(36).substring(2, 15);
+                            document.getElementById('csrf_token').value = csrfToken;
+                            
+                            const form = document.getElementById('contactForm');
+                            const submitBtn = document.getElementById('submitBtn');
+                            const formStatus = document.getElementById('formStatus');
+                            
+                            // Form validation
+                            function validateField(field, errorId, validationFn) {
+                                const errorElement = document.getElementById(errorId);
+                                const isValid = validationFn(field);
+                                
+                                if (!isValid) {
+                                    field.setAttribute('aria-invalid', 'true');
+                                    field.classList.add('error');
+                                    return false;
+                                } else {
+                                    field.setAttribute('aria-invalid', 'false');
+                                    field.classList.remove('error');
+                                    errorElement.textContent = '';
+                                    return true;
+                                }
+                            }
+                            
+                            // Validation functions
+                            const validations = {
+                                required: field => field.value.trim() !== '',
+                                email: field => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value),
+                                phone: field => /^[0-9]{10,15}$/.test(field.value),
+                                minLength: (field, min) => field.value.length >= min,
+                                maxLength: (field, max) => field.value.length <= max,
+                                pattern: (field, pattern) => new RegExp(pattern).test(field.value)
+                            };
+                            
+                            // Form submission
+                            form.addEventListener('submit', async function(e) {
+                                e.preventDefault();
+                                
+                                // Reset form status
+                                formStatus.textContent = '';
+                                formStatus.className = 'form-status';
+                                
+                                // Basic validation
+                                let isValid = true;
+                                
+                                // Check honeypot field
+                                const honeypot = document.getElementById('website');
+                                if (honeypot.value !== '') {
+                                    // Likely a bot, silently fail
+                                    return false;
+                                }
+                                
+                                // Validate required fields
+                                const requiredFields = [
+                                    { id: 'firstName', name: 'First Name', min: 2, max: 50, pattern: '^[A-Za-z\\s]+$' },
+                                    { id: 'lastName', name: 'Last Name', min: 2, max: 50, pattern: '^[A-Za-z\\s]+$' },
+                                    { id: 'email', name: 'Email', type: 'email' },
+                                    { id: 'phone', name: 'Phone', type: 'tel' },
+                                    { id: 'program', name: 'Program of Interest' },
+                                    { id: 'serviceType', name: 'Service Type' },
+                                    { id: 'message', name: 'Message', min: 10, max: 1000 },
+                                    { id: 'privacy', name: 'Privacy Policy' }
+                                ];
+                                
+                                requiredFields.forEach(field => {
+                                    const element = document.getElementById(field.id);
+                                    const errorElement = document.getElementById(`${field.id}Error`);
+                                    
+                                    // Skip validation for hidden fields (like checkboxes with hidden inputs)
+                                    if (element.offsetParent === null) return;
+                                    
+                                    if (field.type === 'email' && !validations.email(element)) {
+                                        errorElement.textContent = 'Please enter a valid email address';
+                                        element.setAttribute('aria-invalid', 'true');
+                                        element.classList.add('error');
+                                        isValid = false;
+                                    } else if (field.type === 'tel' && !validations.phone(element)) {
+                                        errorElement.textContent = 'Please enter a valid 10-15 digit phone number';
+                                        element.setAttribute('aria-invalid', 'true');
+                                        element.classList.add('error');
+                                        isValid = false;
+                                    } else if (field.min && !validations.minLength(element, field.min)) {
+                                        errorElement.textContent = `${field.name} must be at least ${field.min} characters`;
+                                        element.setAttribute('aria-invalid', 'true');
+                                        element.classList.add('error');
+                                        isValid = false;
+                                    } else if (field.max && !validations.maxLength(element, field.max)) {
+                                        errorElement.textContent = `${field.name} must be less than ${field.max} characters`;
+                                        element.setAttribute('aria-invalid', 'true');
+                                        element.classList.add('error');
+                                        isValid = false;
+                                    } else if (field.pattern && !validations.pattern(element, field.pattern)) {
+                                        errorElement.textContent = `Please enter a valid ${field.name.toLowerCase()}`;
+                                        element.setAttribute('aria-invalid', 'true');
+                                        element.classList.add('error');
+                                        isValid = false;
+                                    } else if (!validations.required(element)) {
+                                        errorElement.textContent = `${field.name} is required`;
+                                        element.setAttribute('aria-invalid', 'true');
+                                        element.classList.add('error');
+                                        isValid = false;
+                                    } else {
+                                        errorElement.textContent = '';
+                                        element.setAttribute('aria-invalid', 'false');
+                                        element.classList.remove('error');
+                                    }
+                                });
+                                
+                                if (!isValid) {
+                                    formStatus.textContent = 'Please fix the errors in the form before submitting.';
+                                    formStatus.className = 'form-status error';
+                                    return false;
+                                }
+                                
+                                // If we get here, form is valid
+                                try {
+                                    // Show loading state
+                                    submitBtn.disabled = true;
+                                    submitBtn.classList.add('loading');
+                                    
+                                    // Simulate form submission (replace with actual fetch/AJAX call)
+                                    await new Promise(resolve => setTimeout(resolve, 1500));
+                                    
+                                    // Show success message
+                                    formStatus.textContent = 'Thank you for your message! We will get back to you soon.';
+                                    formStatus.className = 'form-status success';
+                                    form.reset();
+                                    
+                                    // Reset form after success
+                                    setTimeout(() => {
+                                        formStatus.textContent = '';
+                                        formStatus.className = 'form-status';
+                                    }, 5000);
+                                    
+                                } catch (error) {
+                                    console.error('Form submission error:', error);
+                                    formStatus.textContent = 'There was an error submitting the form. Please try again later.';
+                                    formStatus.className = 'form-status error';
+                                } finally {
+                                    // Reset loading state
+                                    submitBtn.disabled = false;
+                                    submitBtn.classList.remove('loading');
+                                }
+                            });
+                            
+                            // Real-time validation on blur
+                            form.querySelectorAll('input, textarea, select').forEach(field => {
+                                field.addEventListener('blur', function() {
+                                    if (field.required || field.value.trim() !== '') {
+                                        const event = new Event('submit', { cancelable: true });
+                                        form.dispatchEvent(event);
+                                    }
+                                });
+                                
+                                // Clear error on focus
+                                field.addEventListener('focus', function() {
+                                    const errorId = `${field.id}Error`;
+                                    const errorElement = document.getElementById(errorId);
+                                    if (errorElement) {
+                                        errorElement.textContent = '';
+                                    }
+                                    field.setAttribute('aria-invalid', 'false');
+                                    field.classList.remove('error');
+                                });
+                            });
+                            
+                            // Prevent form submission on Enter key in textareas
+                            form.querySelectorAll('textarea').forEach(textarea => {
+                                textarea.addEventListener('keydown', function(e) {
+                                    if (e.key === 'Enter' && e.ctrlKey) {
+                                        form.dispatchEvent(new Event('submit'));
+                                    }
+                                });
+                            });
+                        });
+                        </script>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get in Touch Section -->
+    <section class="get-in-touch-section">
+        <div class="container">
+            <div class="get-in-touch-content">
+                <h2 class="section-title">Get in Touch with Us</h2>
+                <div class="touch-grid">
+                    <div class="touch-text">
+                        <p class="touch-description">
+                            Ready to start your medical career journey? Our expert team is here to provide 
+                            personalized guidance and answer all your questions about medical admissions.
+                        </p>
+                        <p class="touch-subtext">
+                            Whether you're a student looking for admission guidance, a parent seeking 
+                            information, or an institution wanting to partner with us, we're here to help.
+                        </p>
+                    </div>
+                    <div class="touch-actions">
+                        <div class="action-buttons">
+                            <a href="tel:+91-11-4567-8900" class="btn btn-primary">
+                                <i class="fas fa-phone"></i>
+                                Call Now
+                            </a>
+                            <a href="https://wa.me/919876543210" class="btn btn-secondary" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                WhatsApp
+                            </a>
+                            <a href="mailto:info@expertconsultancy.com" class="btn btn-outline">
+                                <i class="fas fa-envelope"></i>
+                                Email Us
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Find Our Office</h2>
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.0726893827543!2d77.21772131508084!3d28.63576898240235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd0683d1b2b9%3A0x8b5b5b5b5b5b5b5b!2sConnaught%20Place%2C%20New%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1635789123456!5m2!1sen!2sin"
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <div class="map-info">
+                    <h3>Visit Our Delhi Office</h3>
+                    <p>
+                        Our office is conveniently located in the heart of Delhi at Connaught Place, 
+                        easily accessible by metro, bus, and other public transportation.
+                    </p>
+                    <div class="directions-info">
+                        <h4>How to Reach:</h4>
+                        <ul>
+                            <li><strong>Metro:</strong> Rajiv Chowk Metro Station (Blue & Yellow Lines)</li>
+                            <li><strong>Bus:</strong> Multiple bus routes to Connaught Place</li>
+                            <li><strong>Parking:</strong> Paid parking available nearby</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Contact Options -->
+    <section class="quick-contact">
+        <div class="container">
+            <h2 class="section-title">Quick Contact Options</h2>
+            <div class="quick-contact-grid">
+                <div class="quick-contact-card">
+                    <div class="quick-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Call Now</h3>
+                    <p>Speak directly with our admission experts</p>
+                    <a href="tel:+91-11-4567-8900" class="btn btn-primary">Call +91-11-4567-8900</a>
+                </div>
+
+                <div class="quick-contact-card">
+                    <div class="quick-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Get instant responses to your queries</p>
+                    <a href="https://wa.me/919876543210" class="btn btn-primary" target="_blank">Chat on WhatsApp</a>
+                </div>
+
+                <div class="quick-contact-card">
+                    <div class="quick-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Book Appointment</h3>
+                    <p>Schedule a face-to-face consultation</p>
+                    <a href="#" class="btn btn-primary" onclick="bookAppointment()">Book Appointment</a>
+                </div>
+
+                <div class="quick-contact-card">
+                    <div class="quick-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video Call</h3>
+                    <p>Connect with us via video consultation</p>
+                    <a href="#" class="btn btn-primary" onclick="scheduleVideoCall()">Schedule Video Call</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="contact-faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>How quickly will I receive a response to my inquiry?</h4>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We typically respond to all inquiries within 24 hours during business days. For urgent matters, you can call us directly or use WhatsApp for faster response.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Is the initial consultation really free?</h4>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer a completely free initial consultation to understand your requirements and explain how our services can help you achieve your medical career goals.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Can I visit your office without an appointment?</h4>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>While we welcome walk-ins, we recommend scheduling an appointment to ensure our experts are available to give you dedicated time and attention.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Do you provide services for international students?</h4>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we assist both Indian and international students seeking admission to medical colleges in India. We also provide guidance for Indian students looking to study abroad.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Expert Educational Consultancy</h3>
+                    <p>AI Powered, Data Driven Medical Admission Guidance Since 1995</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#mbbs">MBBS Admissions</a></li>
+                        <li><a href="services.html#bds">BDS Admissions</a></li>
+                        <li><a href="services.html#md">MD/MS Programs</a></li>
+                        <li><a href="services.html#alternative">Alternative Medicine</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Delhi, India</p>
+                        <p><i class="fas fa-phone"></i> +91-11-4567-8900</p>
+                        <p><i class="fas fa-envelope"></i> info@expertconsultancy.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Expert Educational Consultancy. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        function bookAppointment() {
+            alert('Appointment booking system will be integrated. For now, please call us at +91-11-4567-8900');
+        }
+        
+        function scheduleVideoCall() {
+            alert('Video call scheduling system will be integrated. For now, please email us at info@expertconsultancy.com');
+        }
+    </script>
+</body>
+</html>
